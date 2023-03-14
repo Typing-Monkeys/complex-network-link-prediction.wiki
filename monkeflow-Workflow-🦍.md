@@ -22,6 +22,44 @@ Per saperne di più guarda https://nvie.com/posts/a-successful-git-branching-mod
 Il nostro [monkeflow Workflow 🦍](https://github.com/Typing-Monkeys/monkeflow) differisce leggermente dall'originale [gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) in quanto, una volta terminata una feature, release, ecc. aprirà in automatico una Pull Request su GitHub invece che effettuare il merge localmente.
 
 **N.B.:** il codice non è tra i più robusti e sicuramente ci sarà qualche problema, ma se ti attiene alla seguente sezione tutto dovrebbe andare liscio
+
+## Requisiti
+
+Per poter installare ed utilizzare correttamente monkeflow ti servono:
+
+- `git`
+- `make`
+- `gh` (GitHub-cli)
+
+Devi anche aver configurato il comando `gh`. Una volta installato (vedi https://cli.github.com/) esegui il comando
+
+```bash
+gh auth login
+```
+
+segui le semplici istruzioni ed autenticati.
+
+Per verificare se la procedura ha avuto successo usa
+
+```bash
+gh auth status
+```
+## Installazione
+
+Prima di tutto assicurati di non avere già installato gitflow in precedenza, nel caso provvedi a rimuoverlo.<br>
+Poi inizia con il clonare la repo con il comando:
+
+```bash
+git clone https://github.com/Typing-Monkeys/monkeflow.git
+```
+
+entra nella repo ed avvia l'installazione:
+
+```bash
+cd monkeflow
+sudo make install
+```
+
 ## Utilizzo
 
 ### Repo Init
