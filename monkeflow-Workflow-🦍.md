@@ -25,13 +25,16 @@ Il nostro [monkeflow Workflow 🦍](https://github.com/Typing-Monkeys/monkeflow)
 ## Utilizzo
 
 ### Repo Init
-In generale, appena creata una repo deve essere inizializzata con il comando 
+Quando effetti il clone di una repo (che sia nuova o che utilizzi già gitflow/monkeflow) devi inizializzarla per dire a git
+come utilizzare il workflow. Esegui il seguente comando:
 
 ```
 git monke init
 ```
 
-In questo caso è già stato fatto e non avrai bisogno di rifalro.
+Ti verrà chiesto di scegliere il branch di release (il `main` o `master`), il branch di sviluppo (`develop` o `devel`) e altre informazioni.
+Se la repo è già stata inizializzata in precedenza **assicurati** che i branch che ti suggerisce in automatico siano corretti.
+Per le altre impostazioni puoi andare sempre avanti premendo invio e scegliere quelle di default.
 
 ### New Feature
 
