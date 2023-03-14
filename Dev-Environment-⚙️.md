@@ -5,7 +5,7 @@ Sono pochi e semplici passi e probabilmente non avrai bisogno di installare null
 
 - `python >= 3.10`
 - `make`
-- `venv`
+- `virtualenv`
 
 ## Creazione environment
 
