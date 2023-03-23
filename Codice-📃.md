@@ -46,3 +46,25 @@ sulle performance di esecuzione del codice.
 - `str`: il nodo che corrisponde al dato indice
 
 ### to_adjacency_matrix
+
+Lista delle funzioni disponibili:
+
+
+```python
+to_adjacency_matrix(G: nx.Graph, sparse=True) -> csr_matrix | np.ndarray:
+```
+
+#### `to_adjacency_matrix(G: nx.Graph, sparse=True) -> csr_matrix | np.ndarray`
+
+Ritorna la Matrice di Adiacenza del grafo fornito.
+Se non specificato ritorna una matrice sparsa, altrimenti può ritornare anche una
+matrice di numpy.
+
+**Args:**
+
+- `G: nx.Graph`: il grafo di cui si vuole avere la matrice di Adiacenza
+- `sparse=True`: se `True` ritorna una matrice Sparsa, altrimenti un `np.ndarry`
+
+**Return:**
+
+- `csr_matrix | np.ndarry`: matrice di Adiacenza
