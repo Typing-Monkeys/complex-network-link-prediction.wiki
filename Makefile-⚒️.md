@@ -39,7 +39,7 @@ Auto-generation commands:
 
    documentation:
        make docstrings     : Generate docstring for all python files (need to manually apply patches).
-       make documentation  : Generate documentation from python docstrings.
+       make docs  : Generate documentation from python docstrings.
 
    make build : Runs the build project process
    make tests : Runs the unit tests
@@ -146,8 +146,10 @@ git apply filename.py.patch
 ```
 
 #### documentation
-_uso:_ `make documentation`<br>
-_uso:_ `make documentation -e DOCS_FORMAT=[""/"--html"/"--pdf"]` specifica in che formato produrre la documentazione. Se lasciato vuoto sarà in Markdown.
+_uso:_ `make docs`<br>
+_uso:_ `make docs -e DOCS_FORMAT=[""/"--html"/"--pdf"]` specifica in che formato produrre la documentazione. Se lasciato vuoto sarà in Markdown.
+_uso:_ `make docs -e DOCS_LATEX=True/False` specifica se attivare o meno il rendering delle formule in LaTex.
+
 
 Genera automaticamente la documentazione partendo dalle docstrings presenti nei file python.
 
