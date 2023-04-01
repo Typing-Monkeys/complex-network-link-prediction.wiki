@@ -7,27 +7,36 @@ Sono pochi e semplici passi e probabilmente non avrai bisogno di installare null
 - `make`
 - `virtualenv`
 
-## Creazione environment
+## Installazione environment
 
-È presente uno script bash che in automatico crea l'ambiente di sviluppo per te, basa utilizzare il seguente comando
+Per installare l'ambiente di sviluppo pronto all'uso eseguire il comando:
 
 ```bash
-# se necessario dare i permessi di esecuzione
-# chmod +x venv_setup.sh
-./venv_setup.sh
+make install-dev
 ```
+
 Noterai che è stata creata una nuova cartella `venv_snlp`. Qui ci sono tutti i file, pacchetti, ecc. necessari al funzionamento
-dell'environment. Questa è ignorata di default da git e NON DEVI MODIFICARLA O ELIMINARLA.
+dell'environment. Questa è ignorata di default da git e NON DEVI MODIFICARLA O ELIMINARLA. Questo ambiente sarà necessario anche per
+generare automaticamente la documentazione dal codice ed avviare gli unit test.
 
 ## Attivazione environment
 
-Una volta installato l'abimente è possibile attivarlo con
+Una volta installato l'ambiente è possibile attivarlo con
 
 ```bash
 source venv_snlp/bin/activate
 ```
 
-e disattivarlo con
+**Nota:** se utilizzi una shell Bash (o sue derivate) non avrai problemi, ma potresti incappare in qualche problema dato che potrebbe non
+essere presente il file `activate`. Dovrai quindi specificare l'estensione della shell che stai utilizzando:
+
+supponiamo che stai utilizzando la shell Fish, allora dovrai fare
+
+```bash
+source venv_snlp/bin/activate.fish
+```
+
+Potrai disattivare l'ambiente con
 
 ```bash
 deactivate
